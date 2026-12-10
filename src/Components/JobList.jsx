@@ -58,20 +58,19 @@ const JobList = () => {
 
   const experienceItems = {
     "Arvys Technology": {
-      jobTitle: "Software Engineer III @",
+      jobTitle: "Software Engineer | IT Instructor @",
       duration: "SEPT 2025 - PRESENT",
       desc: [
-        "Built and launched large-scale machine learning-driven conversion autobidding models at Google scale, influencing bidding decisions across millions of advertisers and users",
-        "Integrated Google Gemini encoders into bidding models to enhance feature representation and improve prediction performance",
-        "Led end-to-end model development (data, training, evaluation, and production launch) for Proxybidder ML systems, directly driving multi-million-dollar revenue impact through improved conversion efficiency",
+        "Mentored and trained junior engineers, fostering a culture of knowledge sharing and continuous learning",
+        "Developed and deployed a real-time bidding system that processes millions of requests per second, ensuring low latency and high availability",
       ],
     },
     "World Brain Technology": {
-      jobTitle: "Software Engineer II @",
+      jobTitle: "Software Engineer @",
       duration: "NOV 2023 - JAN 2025",
       desc: [
-        "Led the development of a generative AI solution using LLMs for advanced prompt engineering, improving SEO and ad relevance, and resulting in a 20% increase in click-through rates, ad revenue and business visibility",
-        "Designed and developed an intuitive user interface for a prompt management system for 500K+ users, with key focus on accessibility, real-time collaboration features, and dynamic data visualization",
+        "Designed and developed a mobile church hymn book application, providing users with easy access to a digital collection of hymns. Implemented intuitive navigation, hymn categorization, and search functionality to enhance accessibility, improve the worship experience, and make finding and singing hymns more convenient for church members.",
+        "Developed a multiplayer storytelling platform that allows 3–5 players to collaboratively create stories in real time, leveraging Socket.IO for seamless communication and interactive gameplay.",
       ],
     },
   };

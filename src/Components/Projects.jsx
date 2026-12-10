@@ -54,7 +54,7 @@ const projects = {
 
 const Project = () => {
   return (
-    <section id="projects" className="m-auto max-w-250 px-6 py-10">
+    <section id="web-projects" className="m-auto max-w-250 px-6 py-10">
       {/* Section Heading */}
       <div className="mx-auto max-w-250 py-4">
         <FadeInSection>
