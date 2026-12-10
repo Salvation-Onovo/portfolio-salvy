@@ -67,7 +67,7 @@ const About = () => {
               {two}
             </div>
 
-            <div className="hidden lg:flex pl-10">
+            <div className="hidden md:flex lg:flex pl-10">
               <img
                 className="max-w-75 h-auto rounded-[10px] ml-7.5 shadow-[6px_13px_23px_-5px_rgba(0,0,0,0.46)] border-0 hover:-translate-y-2 transition-transform"
                 src={"/src/assets/profile.jpeg"}
